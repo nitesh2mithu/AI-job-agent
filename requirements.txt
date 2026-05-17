@@ -1,0 +1,4 @@
+certifi==2026.4.22
+beautifulsoup4==4.14.3
+requests==2.34.2
+playwright==1.59.0
